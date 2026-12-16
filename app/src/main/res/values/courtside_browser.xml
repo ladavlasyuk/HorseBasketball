@@ -1,8 +1,8 @@
 <resources>
     <string name="courtside_privacy_policy">Privacy Policy</string>
-    <color name="courtside_activity_background">#063366</color>
-    <color name="courtside_surface_bg">#063366</color>
-    <color name="courtside_loader_color">#E5D34A</color>
+    <color name="courtside_activity_background">#FFFFFF</color>
+    <color name="courtside_surface_bg">#FFFFFF</color>
+    <color name="courtside_loader_color">#000000</color>
     <style name="CourtsideWindowAnimation" parent="@android:style/Animation.Activity">
         <item name="android:activityOpenEnterAnimation">@anim/courtside_fade_in</item>
         <item name="android:activityOpenExitAnimation">@anim/courtside_fade_out</item>
